@@ -1,0 +1,106 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f4ebe3, #e8d5c4);
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Hearts container FIX */
+
+.hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Card */
+
+.card {
+    background: rgba(255,255,255,0.6);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 420px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    position: relative;
+    z-index: 10;
+}
+
+/* Title */
+
+.title {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    color: #5c3a2e;
+}
+
+.title i {
+    color: #c9786f;
+}
+
+/* Aya glow animation */
+
+.aya {
+    color: #b66b5e;
+    font-weight: bold;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #b66b5e; }
+    to { text-shadow: 0 0 25px #ffb6a3; }
+}
+
+/* Quote */
+
+.quote {
+    margin: 20px 0;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #6b4a3c;
+}
+
+/* GIF */
+
+.gif {
+    width: 220px;
+    margin: auto;
+}
+
+/* Cats icons */
+
+.cats {
+    margin-top: 25px;
+    font-size: 28px;
+    color: #333;
+}
+
+.cats i {
+    margin: 10px;
+}
+
+/* Floating hearts */
+
+.heart {
+    position: absolute;
+    bottom: -20px;
+    color: #d98b8b;
+    animation: float 6s linear infinite;
+}
